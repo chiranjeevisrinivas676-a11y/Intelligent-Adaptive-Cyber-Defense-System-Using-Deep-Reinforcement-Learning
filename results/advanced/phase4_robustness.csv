@@ -1,0 +1,10 @@
+Defender,Attacker,Mean return,Breach rate,Damage caused,Survived steps,Hosts compromised,Crown jewels compromised,Compromised hosts cleaned,False isolations,Normal flows blocked,Analyst escalations
+Rule-based playbook,Scripted kill chain,-197.30650069236756,0.69,173.52050057709218,108.0,8.31,1.69,6.04,4.98,74.84,0.0
+Rule-based playbook,RL attacker A1 (vs D0),-212.40750027418142,0.15,231.82449995398522,141.92,24.75,1.9,20.27,3.1,134.54,0.0
+Rule-based playbook,RL attacker A2 (vs D1),-220.2830010849834,0.36,234.98550090909004,129.94,24.1,1.82,18.59,4.12,127.35,0.0
+GNN D0 (trained vs playbook),Scripted kill chain,16.44249932050705,0.03,48.171000285446645,148.39,20.05,1.73,19.52,2.79,0.0,0.0
+GNN D0 (trained vs playbook),RL attacker A1 (vs D0),31.843499179780483,0.0,128.02300007879734,150.0,46.38,2.54,44.7,1.96,0.0,0.0
+GNN D0 (trained vs playbook),RL attacker A2 (vs D1),67.48499927967787,0.0,94.18600055903197,150.0,43.68,2.32,42.15,2.45,0.0,0.0
+GNN D1 (adversarially trained),Scripted kill chain,23.387499318420886,0.0,35.347500279545784,150.0,19.74,1.53,19.1,4.22,0.0,0.0
+GNN D1 (adversarially trained),RL attacker A1 (vs D0),84.19049935907125,0.0,68.99100011706352,150.0,47.39,1.39,45.9,5.48,0.0,0.0
+GNN D1 (adversarially trained),RL attacker A2 (vs D1),91.61199951648712,0.0,64.71500056535005,150.0,44.47,1.95,43.22,5.07,0.0,0.0

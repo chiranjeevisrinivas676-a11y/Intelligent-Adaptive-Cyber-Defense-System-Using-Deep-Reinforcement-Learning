@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+logs/
+data/flows*.csv
+data/raw/
+data/raw2018/
+results/*monitor.csv

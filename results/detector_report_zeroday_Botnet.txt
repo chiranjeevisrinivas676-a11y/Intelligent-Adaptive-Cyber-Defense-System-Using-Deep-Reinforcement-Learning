@@ -1,0 +1,23 @@
+              precision    recall  f1-score   support
+
+      BENIGN      0.876     0.979     0.925      9000
+        DDoS      0.998     0.998     0.998      1800
+    PortScan      1.000     1.000     1.000      1500
+  BruteForce      0.980     0.983     0.982       900
+   WebAttack      0.796     0.776     0.786       750
+      Botnet      0.000     0.000     0.000       750
+Infiltration      0.528     0.189     0.278       450
+
+    accuracy                          0.902     15150
+   macro avg      0.740     0.704     0.710     15150
+weighted avg      0.852     0.902     0.873     15150
+
+
+Anomaly score (mean) and share above alert threshold per class:
+  BENIGN        mean=0.22  flagged=1%  tree-disagreement=0.10
+  DDoS          mean=0.57  flagged=75%  tree-disagreement=0.01
+  PortScan      mean=0.92  flagged=100%  tree-disagreement=0.00
+  BruteForce    mean=0.17  flagged=0%  tree-disagreement=0.04
+  WebAttack     mean=0.32  flagged=6%  tree-disagreement=0.26
+  Botnet        mean=0.34  flagged=15%  tree-disagreement=0.12
+  Infiltration  mean=0.23  flagged=1%  tree-disagreement=0.38

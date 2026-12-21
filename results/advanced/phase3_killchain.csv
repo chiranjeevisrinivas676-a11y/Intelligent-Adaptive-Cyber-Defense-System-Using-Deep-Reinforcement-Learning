@@ -1,0 +1,9 @@
+Network,Defender,Mean return,Breach rate,Damage caused,Survived steps,Hosts compromised,Crown jewels compromised,Compromised hosts cleaned,False isolations,Normal flows blocked,Analyst escalations
+15-host network (training size),No defence,-234.25600038707256,1.0,231.81600038707256,49.25,3.3,1.1,0.0,0.0,0.0,0.0
+15-host network (training size),Rule-based playbook,-197.30650069236756,0.69,173.52050057709218,108.0,8.31,1.69,6.04,4.98,74.84,0.0
+15-host network (training size),MLP-PPO,24.012499213159085,0.0,18.630500233173372,150.0,18.56,0.41,18.02,3.89,6.93,9.92
+15-host network (training size),GNN-PPO,16.44249932050705,0.03,48.171000285446645,148.39,20.05,1.73,19.52,2.79,0.0,0.0
+25-host network (never seen),No defence,-234.42300053954125,1.0,231.96300053954124,50.3,3.0,1.29,0.0,0.0,0.0,0.0
+25-host network (never seen),Rule-based playbook,-187.45200073784588,0.69,169.03350064843892,108.65,7.41,1.87,5.42,5.07,49.17,0.0
+25-host network (never seen),GNN-PPO,-23.7040006428957,0.04,79.25650044888258,147.58,17.59,2.94,16.68,1.06,0.0,0.0
+25-host network (never seen),MLP-PPO,,,,,,,,,,
