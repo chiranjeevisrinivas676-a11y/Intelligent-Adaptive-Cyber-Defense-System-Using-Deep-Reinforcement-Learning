@@ -37,7 +37,7 @@ if errorlevel 1 (
 )
 
 echo.
-echo Starting the dashboard at http://localhost:8501  (close this window to stop it)
-start "" cmd /c "timeout /t 8 >nul & start http://localhost:8501"
-python -m streamlit run dashboard\app.py --server.headless true
+echo Starting the dashboard at http://localhost:8502  (close this window to stop it)
+start "" cmd /c "timeout /t 8 >nul & start http://localhost:8502"
+python -m streamlit run dashboard\app.py --server.headless true --server.port 8502
 pause
